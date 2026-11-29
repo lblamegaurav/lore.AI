@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --bg-offwhite: #0b1220;
+  --bg-beige: #182238;
+  --bg-beige-dark: #222f4a;
+  --surface-white: #131b2e;
+  --ink-black: #f4efe8;
+  --ink-brown: #c9a35e;
+  --ink-muted: #9aa5b8;
+  --border-warm: #2a354d;
+  --accent-brown: #c9a35e;
+  --accent-brown-hover: #d9b675;
+}
+
+@theme inline {
+  --color-offwhite: var(--bg-offwhite);
+  --color-beige: var(--bg-beige);
+  --color-beige-dark: var(--bg-beige-dark);
+  --color-surface-white: var(--surface-white);
+  --color-ink-black: var(--ink-black);
+  --color-ink-brown: var(--ink-brown);
+  --color-ink-muted: var(--ink-muted);
+  --color-border-warm: var(--border-warm);
+  --color-accent-brown: var(--accent-brown);
+  --color-accent-brown-hover: var(--accent-brown-hover);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--bg-offwhite);
+  color: var(--ink-black);
+  font-family: var(--font-geist-sans), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.lawyer-dark {
+  --bg-offwhite: #070b14;
+  --bg-beige: #12192b;
+  --bg-beige-dark: #1c2640;
+  --surface-white: #0e1424;
+  --ink-black: #f4efe8;
+  --ink-brown: #d9b675;
+  --ink-muted: #8b97ad;
+  --border-warm: #222d45;
+  --accent-brown: #c9a35e;
+  --accent-brown-hover: #d9b675;
+}
