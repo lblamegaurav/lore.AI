@@ -1,3 +1,16 @@
+### Lore AI – Project Overview
+
+Lore AI is an AI-powered legal assistance platform that connects people who need legal help with lawyers. Its main aim is to make the process of getting legal assistance simpler, faster, and easier to understand, even for people who don't have much legal knowledge.
+
+A client can create a new case by explaining their legal problem in simple, everyday language. Instead of filling out a long, complicated form, the AI assistant asks relevant follow-up questions to understand what happened, gathers important details, and helps prepare a clear summary of the case. It can also suggest relevant documents that the client may need to provide.
+
+Based on the case category, such as criminal law, property disputes, or employment issues, Lore AI helps clients discover suitable lawyers. Clients can view lawyer profiles, compare their experience and fees, and select a lawyer for their case.
+
+Once a case is submitted, the client and lawyer can communicate through a dedicated chat, share documents, and schedule appointments. Clients can also view their existing cases, check their progress, and access important case-related information in one place.
+
+For lawyers, Lore AI provides a dedicated workspace where they can manage incoming cases, review case details, communicate with clients, organize documents, and manage appointments. It also includes Ask Lore AI, a private AI assistant that helps lawyers understand case information and documents, generate case summaries, and get AI-powered assistance with their work.
+
+Overall, Lore AI brings clients, lawyers, case information, communication, and AI assistance together in one platform. The goal is not to replace lawyers or provide a final legal judgment, but to make legal services more accessible and help both clients and lawyers manage the legal process more efficiently.
 # Lore AI
 
 A unified legal intelligence platform built with **Next.js 16 (App Router + Turbopack)**, **Supabase (Auth, Postgres with RLS, Private Storage)**, and **Google Gemini (`@google/genai`)**, connecting clients and lawyers through guided case intake, document extraction, case workspaces, and AI legal assistance.
