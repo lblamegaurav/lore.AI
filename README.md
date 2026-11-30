@@ -2,7 +2,8 @@
 
 A unified legal intelligence platform built with **Next.js 16 (App Router + Turbopack)**, **Supabase (Auth, Postgres with RLS, Private Storage)**, and **Google Gemini (`@google/genai`)**, connecting clients and lawyers through guided case intake, document extraction, case workspaces, and AI legal assistance.
 
-**Live Production App:** https://loreai-sable.vercel.app
+**Live Production App:** https://loreai-sable.vercel.app  
+**Architecture, File Map & Security Guide:** [PROJECT_GUIDE.md](PROJECT_GUIDE.md)
 
 ## Local Setup
 
