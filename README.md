@@ -1,4 +1,4 @@
-### Lore AI – Project Overview
+### Lore AI – Project Overview ( Live Production App: https://loreai-sable.vercel.app )
 
 Lore AI is an AI-powered legal assistance platform that connects people who need legal help with lawyers. Its main aim is to make the process of getting legal assistance simpler, faster, and easier to understand, even for people who don't have much legal knowledge.
 
